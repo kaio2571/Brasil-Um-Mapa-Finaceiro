@@ -119,7 +119,7 @@ function handleNavigation(event){
   if(!target)return;
   event.preventDefault();
   renderPage(target.dataset.page);
-  document.getElementById("sidebar")?.classList.remove("open");
+  document.querySelector(".sidebar")?.classList.remove("open");
 }
 nav.addEventListener("click",handleNavigation);
 tabs.addEventListener("click",handleNavigation);
