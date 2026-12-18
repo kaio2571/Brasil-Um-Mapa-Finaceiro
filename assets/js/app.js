@@ -112,7 +112,7 @@ const pages = {
         groups:[
           {
             title:"Mercado de trabalho ainda resiliente",
-            body:"No trimestre ago.–out. de 2026, a desocupação ficou em 5,1%. O rendimento médio real habitual chegou a R$ 3.812, 3,5% acima do mesmo trimestre de 2025. Isso é um ponto de partida melhor do que um mercado de trabalho em deterioração generalizada, embora a média não represente todos os trabalhadores."
+            body:"No trimestre ago.–out. de 2026, a desocupação ficou em 5,1%. O rendimento médio real habitual chegou a R$ 3.812, 3,5% acima do mesmo trimestre de 2025. O Orçamento de 2027 aprovado pelo Congresso usa R$ 1.741 como referência para o salário mínimo, enquanto os cálculos divulgados em 17/12 apontavam R$ 1.743; o valor definitivo depende de decreto. Isso é um ponto de partida melhor do que um mercado de trabalho em deterioração generalizada, embora a média não represente todos os trabalhadores e o piso não garanta sozinho um orçamento confortável."
           },
           {
             title:"Alívio no Imposto de Renda para parte dos trabalhadores",
@@ -141,6 +141,18 @@ const pages = {
           "Endividamento elevado: o BC registrou endividamento das famílias equivalente a 50,1% da renda anual disponível em agosto e comprometimento de 29% da renda com serviço da dívida em setembro. A inadimplência do crédito no sistema financeiro alcançou 5,1% da carteira em outubro; esse número não é a porcentagem de famílias inadimplentes.",
           "Clima e alimentos: a previsão do INPE/INMET aponta El Niño muito forte no período dez/2026–fev/2027 e padrões de chuva diferentes por região. Isso pode afetar safra, preços, energia e infraestrutura, mas não determina sozinho o resultado de todo o ano.",
           "Incerteza fiscal e externa: mudanças nas expectativas sobre orçamento, dívida, câmbio e conflitos internacionais podem alterar juros, preços e decisões de investimento."
+        ]
+      },
+      {
+        title:"Contas públicas: diferencie orçamento, dívida e dinheiro disponível",
+        body:"O Congresso aprovou o Orçamento de 2027 com um total reportado de R$ 7,5 trilhões; cerca de R$ 2,186 trilhões são destinados ao refinanciamento da dívida pública. O total não é uma quantia livre para novas políticas ou investimentos: inclui operações de rolagem e outras despesas. A leitura responsável acompanha resultado primário, dívida, juros, execução e qualidade do gasto — e não conclui insolvência a partir de um número isolado.",
+        items:[
+          "Uma meta fiscal aprovada é um objetivo e uma estimativa; a execução pode divergir.",
+          "Compare dívida bruta, resultado primário, custo dos juros e crescimento nominal do PIB ao longo do tempo.",
+          "Para decisões domésticas, acompanhe os efeitos concretos: inflação, juros, emprego, serviços e impostos."
+        ],
+        links:[
+          ["Senado — Orçamento de 2027 e refinanciamento da dívida","https://www12.senado.leg.br/radio/1/noticia/2026/12/17/orcamento-de-2027-preve-receita-de-r-7-5-trilhoes-e-salario-minimo-de-r-1.743"]
         ]
       },
       {
