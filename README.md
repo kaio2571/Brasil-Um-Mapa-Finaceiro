@@ -55,6 +55,17 @@ Todo indicador publicado deve apresentar:
 
 Não misturar projeção com resultado observado. Não publicar estatísticas sem rastreabilidade.
 
+## Publicação no GitHub Pages
+
+O projeto é um site estático: não exige compilação nem servidor backend. Para publicar:
+
+1. Abra **Settings → Pages** no repositório.
+2. Em **Build and deployment → Source**, selecione **Deploy from a branch**.
+3. Em **Branch**, selecione `main` e a pasta `/(root)`.
+4. Clique em **Save**.
+
+A URL esperada do site é https://kaio2571.github.io/Brasil-Um-Mapa-Finaceiro/. O GitHub pode levar alguns minutos para concluir a primeira publicação. Alterações posteriores enviadas à `main` serão publicadas automaticamente.
+
 ## Execução local
 
 Abra `index.html` diretamente no navegador. Para desenvolvimento, também pode usar um servidor estático:
