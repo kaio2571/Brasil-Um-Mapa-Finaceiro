@@ -38,6 +38,10 @@ Reunir informações por áreas temáticas, conectando indicadores nacionais à 
 
 As páginas temáticas são documentos Markdown independentes em `dados/`. O `index.html` é o único HTML principal; ele mantém o layout e carrega a página selecionada a partir de um catálogo JavaScript. Não criar um segundo HTML principal por área.
 
+## Guia 2027
+
+A página `Guia 2027` organiza projeções, oportunidades, riscos, proteção financeira e saúde emocional. O conteúdo identifica dados observados, projeções e regras em transição, com corte em 18/12/2026 e referências primárias para atualização. O catálogo de conteúdo da interface fica em `assets/js/app.js`; a pasta `dados/cenarios-2027/` registra metodologia, proveniência e histórico de atualização.
+
 ## Navegação
 
 A interface possui navegação lateral, abas superiores, busca e uma coluna de contexto. Cada área pode crescer de forma independente, preservando uma experiência unificada.
