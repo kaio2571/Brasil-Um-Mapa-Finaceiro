@@ -286,7 +286,7 @@ function escapeHtml(value=""){
 }
 function renderSection(section){
   if(section.type==="topics"){
-    return `<section class="content-card"><div class="section-heading"><h2>${escapeHtml(section.title)}</h2><span>Explore as áreas</span></div><div class="topic-grid">${section.items.map(([title,desc,id])=>`<button class="topic-tile" data-page="${id}"><b>${escapeHtml(title)}</b><span>${escapeHtml(desc)}</span><i>Explorar área →</i></button>`).join("")}</div></section>`;
+    return `<section class="content-card"><div class="section-heading"><h2>${escapeHtml(section.title)}</h2><span>Explore as áreas</span></div><div class="topic-grid">${section.items.map(([title,desc,id])=>`<button type="button" class="topic-tile" data-page="${id}"><b>${escapeHtml(title)}</b><span>${escapeHtml(desc)}</span><i>Explorar área →</i></button>`).join("")}</div></section>`;
   }
   const body = section.body ? `<p>${escapeHtml(section.body)}</p>` : "";
   const stats = section.stats ? `<div class="stat-grid">${section.stats.map(stat=>`<div class="stat"><strong>${escapeHtml(stat.value)}</strong><span>${escapeHtml(stat.label)}</span><small>${escapeHtml(stat.note||"")}</small></div>`).join("")}</div>` : "";
@@ -304,7 +304,6 @@ function renderPage(id){
   document.querySelectorAll("[data-page].nav-item,[data-page].tab").forEach(el=>{
     const active=el.dataset.page===id;
     el.classList.toggle("active",active);
-    if(el.getAttribute("role")==="tab") el.setAttribute("aria-selected",String(active));
   });
   document.querySelectorAll(".nav-item[data-page]").forEach(el=>el.classList.toggle("active",el.dataset.page===id));
   history.replaceState(null,"","#"+id);
